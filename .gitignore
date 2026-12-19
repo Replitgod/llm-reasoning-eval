@@ -3,4 +3,3 @@ __pycache__/
 *.safetensors
 .cache/
 .ipynb_checkpoints/
-results/*.json
