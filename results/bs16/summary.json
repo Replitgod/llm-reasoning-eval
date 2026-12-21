@@ -1,0 +1,16 @@
+[
+  {
+    "mode": "cot",
+    "n": 64,
+    "accuracy": 0.828125,
+    "ci_low": 0.71875,
+    "ci_high": 0.90625,
+    "no_answer": 0,
+    "hit_limit": 7,
+    "avg_tokens": 319.4,
+    "runtime_s": 129.6,
+    "peak_gpu_gb": 6.75,
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "batch_size": 16
+  }
+]
