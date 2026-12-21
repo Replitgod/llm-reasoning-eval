@@ -1,0 +1,30 @@
+[
+  {
+    "mode": "direct",
+    "n": 300,
+    "accuracy": 0.17,
+    "ci_low": 0.12666666666666668,
+    "ci_high": 0.21666666666666667,
+    "no_answer": 0,
+    "hit_limit": 0,
+    "avg_tokens": 7.4,
+    "runtime_s": 30.1,
+    "peak_gpu_gb": 6.47,
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "batch_size": 8
+  },
+  {
+    "mode": "cot",
+    "n": 300,
+    "accuracy": 0.86,
+    "ci_low": 0.82,
+    "ci_high": 0.9,
+    "no_answer": 0,
+    "hit_limit": 14,
+    "avg_tokens": 315.6,
+    "runtime_s": 928.1,
+    "peak_gpu_gb": 6.52,
+    "model": "Qwen/Qwen2.5-3B-Instruct",
+    "batch_size": 8
+  }
+]
